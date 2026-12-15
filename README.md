@@ -1,6 +1,8 @@
-<h1><img src="docs/figures/crnet-logo.png" width="100%" alt="Co-Representation Network for Generalized Zero-Shot Learning by Fei Zhang and Guangming Shi (ICML 2019)"></h1>
+<img src="docs/figures/crnet-logo.png" width="100%" alt="ICML 2019 conference and CRnet project logos">
 
-Version **1.1.0**
+# Co-Representation Network for Generalized Zero-Shot Learning
+
+Fei Zhang and Guangming Shi · ICML 2019 · Version **1.1.0**
 
 [Paper](https://proceedings.mlr.press/v97/zhang19l.html) · [PDF](https://proceedings.mlr.press/v97/zhang19l/zhang19l.pdf) · [Pretrained checkpoints](https://drive.google.com/open?id=1a1cAG1iOZQAUPoxLG96_xZiW21Him4wS)
 
