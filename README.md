@@ -1,4 +1,4 @@
-<img src="docs/figures/crnet-logo.png" width="100%" alt="ICML 2019 conference and CRnet project logos">
+<img src="docs/figures/icml-2019-crnet-banner.png" width="100%" alt="ICML 2019 conference and CRnet project logos">
 
 # Co-Representation Network for Generalized Zero-Shot Learning
 
