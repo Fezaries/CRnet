@@ -1,6 +1,4 @@
-<img src="docs/figures/crnet-logo.png" width="480" alt="CRnet, ICML 2019">
-
-# Co-Representation Network for Generalized Zero-Shot Learning
+<h1><img src="docs/figures/crnet-logo.png" width="720" alt="Co-Representation Network for Generalized Zero-Shot Learning (ICML 2019)"></h1>
 
 Fei Zhang and Guangming Shi · Version **1.1.0**
 
