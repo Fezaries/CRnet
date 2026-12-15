@@ -1,0 +1,5 @@
+# CPython 3.6 on Linux x86-64 with CUDA 9.0
+numpy==1.16.6
+scipy==1.2.3
+scikit-learn==0.20.4
+torch @ https://download.pytorch.org/whl/cu90/torch-0.4.1-cp36-cp36m-linux_x86_64.whl
