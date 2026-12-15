@@ -102,3 +102,8 @@ venv.bak/
 
 # mypy
 .mypy_cache/
+
+# CRnet datasets, checkpoints, and run logs
+/data/
+/models/
+/logs/
